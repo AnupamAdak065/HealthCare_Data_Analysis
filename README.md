@@ -33,7 +33,6 @@ In the highly complex and resource-intensive healthcare sector, optimizing patie
 * **Python (Pandas, NumPy):** Used for advanced data wrangling, handling missing values, calculating derived columns (e.g., Length of Stay, Billing Categories), and deduplication.
 * **Matplotlib & Seaborn:** Deployed for programmatic exploratory data analysis (EDA) to visualize distributions and correlations.
 * **Power BI:** Utilized to build a fully interactive, multi-page relational dashboard with DAX calculations and time-intelligence toggles.
-* **Microsoft Azure / Snowflake:** Cloud environment architecture for hosting, querying, and staging the underlying data models.
 
 ---
 
