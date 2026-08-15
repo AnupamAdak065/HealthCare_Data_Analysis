@@ -1,4 +1,4 @@
-# Healthcare Data Analysis & Patient Outcomes
+# Healthcare Data Analysis
 
 ## 1. Table of Contents
 
