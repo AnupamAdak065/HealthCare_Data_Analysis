@@ -105,4 +105,4 @@ This project successfully transitions raw healthcare transactional data into a s
 *Data Analyst*
 
 * 📧 **Email:** anupamadak065@gmail.com
-* 💼 **LinkedIn:** [Anupam Adak]
+* 💼 **LinkedIn:** [www.linkedin.com/in/anupam-adak-3601091a3]
