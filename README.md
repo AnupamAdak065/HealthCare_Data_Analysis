@@ -71,12 +71,25 @@ In the highly complex and resource-intensive healthcare sector, optimizing patie
 
 The Power BI report is divided into highly focused, interactive pages:
 
-1. **Overview - Patient Admission Summary:** High-level KPIs, monthly admission trends, and admission type/insurance provider distributions.
-2. **Medical Condition & Outcome Analysis:** Granular breakdowns of admissions by condition, test result ratios, and Length of Stay vs. Average Billing correlation.
-3. **Billing & Insurance:** Financial distribution tracking total billing by medical condition, insurance provider market share, and the top 10 highest-billing hospitals.
-4. **Doctor & Hospital Performance:** Ranks the top-performing doctors and hospitals by total admissions and billing efficiency, alongside average length of stay metrics per facility.
-5. **Time-Based Analysis:** Interactive trend lines showing admission volume and billing revenue, with toggle controls to drill down into Yearly, Monthly, and Daily granularities.
-6. **Patient Details:** A comprehensive drill-through table providing raw, row-level patient data (Age, Gender, Condition, Admission Type, Doctor) for targeted operational audits.
+1. **Overview - Patient Admission Summary:**
+
+![Dashboard Overview](Dashboard/1.%20Overview.jpg)
+
+2. **Medical Condition & Outcome Analysis:**
+
+![Medical Condition & Outcome](Dashboard/2.%20Medical%20Condition%20&%20Outcome.jpg)
+
+3. **Billing & Insurance:**
+
+![Billing & Insurance](Dashboard/3.%20Billing%20&%20Insurance.jpg)
+
+4. **Doctor & Hospital Performance:**
+
+![Doctors & Hospitals](Dashboard/4.%20Doctors%20&%20Hospitals.jpg)
+
+5. **Time-Based Analysis:**
+
+![Time-Based Analysis](Dashboard/5.%20Time-Based%20Analysis%20(Yearly).jpg)
 
 ---
 
